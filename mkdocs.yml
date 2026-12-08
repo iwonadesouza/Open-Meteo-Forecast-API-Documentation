@@ -1,0 +1,31 @@
+site_name: Open-Meteo Forecast API Documentation
+site_description: An independent developer guide to the Open-Meteo Forecast API
+
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Overview: index.md
+  - Getting Started: getting-started.md
+  - API Reference: api-reference.md
+  - Response Reference: response-reference.md
+  - Tutorials:
+      - cURL: tutorials/curl.md
+      - Python: tutorials/python.md
+  - Errors and Troubleshooting: errors-troubleshooting.md
+  - Usage and Licensing: usage-licensing.md
+
+markdown_extensions:
+  - tables
+  - fenced_code
+  - admonition
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
