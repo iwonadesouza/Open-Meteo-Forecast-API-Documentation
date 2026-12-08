@@ -1,5 +1,6 @@
 site_name: Open-Meteo Forecast API Documentation
 site_description: An independent developer guide to the Open-Meteo Forecast API
+site_url: https://iwonadesouza.github.io/Open-Meteo-Forecast-API-Documentation/
 
 theme:
   name: material
